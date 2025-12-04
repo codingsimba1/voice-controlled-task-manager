@@ -35,8 +35,8 @@ export default function LoginPage() {
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/10 to-accent/10 p-4">
       <div className="w-full max-w-md space-y-6">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-foreground mb-2">Voice Task Manager</h1>
-          <p className="text-muted-foreground">Manage your tasks with voice commands and keyboard shortcuts</p>
+          <h1 className="text-4xl font-bold text-foreground mb-2">Task Manager</h1>
+          <p className="text-muted-foreground">Voice-controlled task management with keyboard shortcuts</p>
         </div>
 
         <AuthForm mode={authMode} onSuccess={handleSuccess} onModeChange={setAuthMode} />
